@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Observatorio GEO y CRO — Seguros de Salud (DKV)</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 6px solid var(--accent);
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    .grid-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin: 16px 0 20px;
+    }
+    .kpi {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fafafa;
+    }
+    .kpi .num { font-size: 1.4rem; font-weight: 700; color: var(--accent); }
+    .kpi .lbl { font-size: 0.85rem; color: var(--muted); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #f3f4f6; font-weight: 600; }
+    .num-col { text-align: right; white-space: nowrap; }
+    .prio-alta { color: #991b1b; background: #fee2e2; padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 0.8rem; }
+    .prio-media { color: #92400e; background: #fef3c7; padding: 2px 8px; border-radius: 6px; font-weight: 600; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">OBSERVATORIO PÚBLICO GEO &amp; CRO · DKV</span>
+      <h1>Seguros de Salud en España: Análisis GEO y Backlog CRO</h1>
+      <div class="meta">
+        Ejecución analizada: <strong>2026-12-16T17:18:50Z</strong> · Alcance: <strong>22 prompts</strong> (44 respuestas) · Marcas: <strong>DKV, Adeslas, Sanitas, Mapfre, Asisa</strong>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Apartado GEO — Metodología y Conclusiones del Mercado</h2>
+      <p>
+        Se evaluaron <strong>22 prompts</strong> (2 repeticiones por consulta) sobre seguros de salud en España usando fuentes públicas y respuestas generadas con búsqueda web, midiendo visibilidad, <em>Share of Voice</em> ponderado por fase del funnel, tipología de dominios, atributos/tono y co-mención.
+      </p>
+
+      <div class="grid-kpis">
+        <div class="kpi">
+          <div class="num">22 prompts</div>
+          <div class="lbl">Batería analizada (44 respuestas)</div>
+        </div>
+        <div class="kpi">
+          <div class="num">35,0 %</div>
+          <div class="lbl">SoV ponderado DKV en Siniestros y uso</div>
+        </div>
+        <div class="kpi">
+          <div class="num">79,5 % / 77,3 %</div>
+          <div class="lbl">Co-mención de DKV con Sanitas / Adeslas</div>
+        </div>
+        <div class="kpi">
+          <div class="num">P04, P09, P20</div>
+          <div class="lbl">Consultas guía sin mención de marcas</div>
+        </div>
+      </div>
+
+      <ul>
+        <li><strong>Funnel competitivo:</strong> Sanitas lidera en <em>Cobertura</em> y <em>Comparación</em>, Sanitas y Adeslas empujan en <em>Compra</em>, y <strong>DKV</strong> destaca en <em>Siniestros y uso</em>.</li>
+        <li><strong>Co-mención y orden:</strong> DKV coincide habitualmente con Sanitas (35 veces; 17 vs. 18 antes) y Adeslas (34 veces; 16 vs. 18 antes), y suele preceder a Asisa (16 vs. 6) y Mapfre (15 vs. 2).</li>
+        <li><strong>Atributos y fricción:</strong> El balance por eje es mayoritariamente positivo o neutro, con mayor fricción concentrada en <strong>Carencias y Preexistencias</strong>.</li>
+        <li><strong>Respuestas sin marcas (P04, P09, P20):</strong> Cuando el modelo no cita marcas (copago vs. sin copago, familias con niños, cuestionarios de salud/preexistencias), explica criterios prácticos como frecuencia de uso, tope anual de copago, visitas pediátricas y condiciones previas.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Apartado CRO — Hipótesis Priorizadas para DKV (Score ICE)</h2>
+      <p>
+        Backlog deduplicado orientado a mejorar la conversión a <strong>lead y venta en DKV</strong>, ordenado por <strong>Score ICE</strong> <code>(Impacto × Confianza) / Esfuerzo</code>.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th class="num-col">Score ICE</th>
+            <th>Esfuerzo</th>
+            <th>Prioridad</th>
+            <th>Segmento / Flujo DKV</th>
+            <th>Hipótesis de Experimentación CRO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num-col"><strong>36.00</strong></td>
+            <td>Bajo (2/5)</td>
+            <td><span class="prio-media">Media</span></td>
+            <td>Familias / Copago / Premium</td>
+            <td>Incorporar bloque comparativo rápido (<em>Copago</em> vs. <em>Sin copago</em> vs. <em>Reembolso</em>) con CTA a presupuesto por perfil para elevar la conversión a lead/venta.</td>
+          </tr>
+          <tr>
+            <td class="num-col"><strong>32.00</strong></td>
+            <td>Bajo (2/5)</td>
+            <td><span class="prio-alta">Alta</span></td>
+            <td>Carencias</td>
+            <td>Añadir módulo de transparencia sobre carencias y condiciones de traslado antes del CTA de contratación para reducir el abandono previo al formulario.</td>
+          </tr>
+          <tr>
+            <td class="num-col"><strong>24.50</strong></td>
+            <td>Bajo (2/5)</td>
+            <td><span class="prio-alta">Alta</span></td>
+            <td>Autorizaciones</td>
+            <td>Destacar agilidad en autorizaciones, autoservicio digital y prueba social verificada junto al botón de solicitud de llamada/presupuesto.</td>
+          </tr>
+          <tr>
+            <td class="num-col"><strong>18.67</strong></td>
+            <td>Medio (3/5)</td>
+            <td><span class="prio-alta">Alta</span></td>
+            <td>Autónomos</td>
+            <td>Alinear titular, beneficios y CTA de la landing de autónomos con el lenguaje de decisión del segmento para mejorar la conversión de visita a lead.</td>
+          </tr>
+          <tr>
+            <td class="num-col"><strong>18.67</strong></td>
+            <td>Medio (3/5)</td>
+            <td><span class="prio-alta">Alta</span></td>
+            <td>Seniors</td>
+            <td>Ajustar el argumentario sénior (condiciones, acceso médico y claridad) antes del formulario para incrementar el envío de leads cualificados.</td>
+          </tr>
+          <tr>
+            <td class="num-col"><strong>13.50</strong></td>
+            <td>Alto (4/5)</td>
+            <td><span class="prio-media">Media</span></td>
+            <td>Captación / Formularios Lead</td>
+            <td>Simplificar campos obligatorios del formulario de presupuesto de DKV, mejorar etiquetas accesibles y añadir micro-copy de confianza ("sin compromiso").</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
